@@ -1,0 +1,1 @@
+# JANGA titles: one player per line, NUMBER TITLE. OWNER, ADMIN, MODERATOR and STAFF have the staff panel. CONTENT CREATOR, TESTER and others are only for show.
